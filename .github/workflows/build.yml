@@ -2,8 +2,8 @@ name: Build Docker Image
 
 on:
   workflow_dispatch:
+  # AGENTS.md §5: no image from develop pushes before the OGame toleration review (PLAN.md scope 14)
   push:
-    branches: [develop]
     tags: ["*"]
     paths-ignore:
       - "**.md"

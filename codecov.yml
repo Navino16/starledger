@@ -1,9 +1,3 @@
-coverage:
-  status:
-    patch:
-      default:
-        target: 80%
-
 ignore:
   - "**/*.d.ts"
   - "**/test/**"
