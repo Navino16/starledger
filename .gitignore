@@ -6,3 +6,4 @@ coverage/
 .reports/
 graphify-out/
 .claude/settings.local.json
+.playwright-mcp/
