@@ -25,6 +25,7 @@ Décisions prises pendant l'exécution du plan (scopes 1 à 7). Chaque entrée i
 | 2026-11-19 | Réponses ToolDev du 2026-11-18 (fil 598) | Masquage OGLight : hors du champ d'Origin, la fonctionnalité reste sans marqueur `GRAY AREA`. Fond plein écran : pas d'accord, il est supprimé. Données d'autres joueurs : pas d'arbitrage, à notre charge (RGPD). Spec `2026-11-19-tooldev-answers-design.md`. |
 | 2026-11-19 | Fenêtres réglages et détail (remplace la décision du 2026-11-12) | Retour à la Ruling M2 : panneau dans la zone de contenu du jeu, sans calque ; nouvelle option pour l'afficher au-dessus (défaut) ou en dessous du contenu. Scope 29. |
 | 2026-11-19 | Données des autres joueurs (remplace la décision du 2026-11-12 sur le partenaire des transports) | Le client retire noms, identifiants, alliances et noms de planète des autres joueurs avant l'envoi, combats et transports compris ; il garde les coordonnées du combat et la composition des flottes adverses. Côté client seulement : rien n'est nettoyé ni migré sur le serveur. L'événement transport perd `partner`. Scope 30. |
+| 2026-12-03 | Kit commun (remplace la décision du 2026-11-11 sur la couverture) | Starledger adopte le kit `Navino16/.github` 1.4.0 : CI, Renovate, labels, ruleset et réglages du kit, et `build.yml` sans notification Discord. Pas d'image publiée à chaque push sur `develop` tant que dure la revue de tolérance : `build.yml` ne tourne que sur les tags et à la demande. Pas de release pour le moment. Couverture : les cibles du Global YAML du compte Codecov (70 % patch), `codecov.yml` ne garde que l'exclusion des dossiers `test/` ; le plan gratuit ne publie pas de statut projet. |
 
 ## Arbitrages pris sans l'utilisateur
 
@@ -47,7 +48,7 @@ Décisions prises pendant l'exécution du plan (scopes 1 à 7). Chaque entrée i
 | Vaisseau inconnu | Compté en nombre, valorisé à 0. | Futurs vaisseaux sous-valorisés. |
 | XP des formes de vie | Seule l'XP des découvertes est agrégée. | XP d'expédition absente du détail. |
 | Bilan par catégorie | `balance` (gains et pertes valorisés) par catégorie ; tuiles = somme des bilans. | Quelques champs en plus. |
-| Codecov « OK » | Tous les tests passent, projet ≥ 80 %, patch ≥ 80 %. | PR mergée avec une couverture de patch faible. |
+| Codecov « OK » | Tous les tests passent et le statut `codecov/patch` est vert (cibles du Global YAML Codecov depuis le 2026-12-03). | PR mergée avec une couverture de patch faible. |
 
 ### Scope 3 — Socle serveur
 

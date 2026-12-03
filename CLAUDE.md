@@ -2,6 +2,8 @@
 
 @AGENTS.md
 
+@.github/repo-kit.md
+
 - Functional spec: `docs/spec-fonctionnelles.md`
 - MVP design: `docs/superpowers/specs/2026-11-11-mvp-client-sync-design.md`
 
