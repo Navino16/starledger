@@ -10,7 +10,7 @@
   "scripts": {
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
-    "build": "pnpm -r --if-present build",
+    "build": "pnpm -r --if-present build && test -f apps/web/dist/index.html",
     "lint": "biome check .",
     "test:coverage": "vitest run --coverage"
   },
