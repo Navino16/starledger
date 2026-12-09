@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>Navino16/.github#1.4.0"],
+  "extends": ["github>Navino16/.github#1.6.0"],
   "packageRules": [
     {
       "description": "Keep @types/node on the Node major used at runtime (.nvmrc)",
